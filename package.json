@@ -1,0 +1,24 @@
+{
+  "name": "marchand_plus",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node --watch --env-file=.env server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Isenraf/marchand_plus.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Isenraf/marchand_plus/issues"
+  },
+  "homepage": "https://github.com/Isenraf/marchand_plus#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
